@@ -3,7 +3,7 @@ This repository contains the SAM Final Project developed by the iClampIt group. 
 
 
 # Group Members
-Arvie G. Rivera
-Jancel A. Bejer
-Joemar Ammiel B. Brutas
+Arvie G. Rivera,
+Jancel A. Bejer,
+Joemar Ammiel B. Brutas,
 Geoff Larenz M. Penafiel
